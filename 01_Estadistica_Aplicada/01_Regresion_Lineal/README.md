@@ -28,7 +28,9 @@ Los parámetros **no han sido estimados** a partir de datos observados. Su final
 
 ## Publicaciones audiovisuales
 
-El primer vídeo ha sido publicado en LinkedIn, pero aún no se ha incorporado aquí su URL exacta. La asociación vídeo↔parte quedará pendiente hasta disponer de una dirección verificable.
+[![Ver vídeo en LinkedIn](https://img.shields.io/badge/LinkedIn-Ver_v%C3%ADdeo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://lnkd.in/p/eYf9DVWX)
+
+**Miniclase 01 de Estadística aplicada · Regresión lineal simple y múltiple.** Enlace facilitado por el autor; destino y correspondencia exacta con los bloques pendientes de verificación independiente.
 
 ## Material reproducible inicial
 
