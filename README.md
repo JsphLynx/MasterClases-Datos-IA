@@ -28,6 +28,7 @@ La finalidad es demostrar capacidad de **comunicar conceptos complejos**, estruc
 
 | Recurso | Contenido |
 | --- | --- |
+| [Ver vídeo en LinkedIn](https://lnkd.in/p/eYf9DVWX) | Miniclase 01 de Estadística aplicada · Regresión lineal simple y múltiple |
 | [Portal interactivo](https://jsphlynx.github.io/MasterClases-Datos-IA/) | Presentación visual, índice y laboratorio de regresión |
 | [Regresión lineal simple y múltiple](01_Estadistica_Aplicada/01_Regresion_Lineal/README.md) | Programa de 10 bloques con estado de cada entrega |
 | [Fundamentos conceptuales](01_Estadistica_Aplicada/01_Regresion_Lineal/Teoria/01_Fundamentos_Conceptuales.md) | Borrador técnico del primer bloque |
