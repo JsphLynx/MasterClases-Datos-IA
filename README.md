@@ -8,7 +8,7 @@
 
 **Programa formativo y laboratorio técnico en español**
 
-[**Explorar el portal web**](https://jsphlynx.github.io/MasterClases-Datos-IA/) · [**Consultar estado**](ESTADO_DEL_PROYECTO.md)· [**Acceso al catálogo audiovisual de LinkedIn**](https://github.com/JsphLynx/MasterClases-Datos-IA/blob/main/01_Estadistica_Aplicada/01_Regresion_Lineal/README.md) 
+[**Explorar el portal web**](https://jsphlynx.github.io/MasterClases-Datos-IA/) · [**Consultar estado**](ESTADO_DEL_PROYECTO.md) · [**Acceso al catálogo audiovisual de LinkedIn**](https://github.com/JsphLynx/MasterClases-Datos-IA/blob/main/01_Estadistica_Aplicada/01_Regresion_Lineal/README.md) 
 
 </div>
 
