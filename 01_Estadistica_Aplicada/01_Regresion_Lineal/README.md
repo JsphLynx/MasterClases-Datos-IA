@@ -26,7 +26,7 @@
 
 Los parámetros **no han sido estimados** a partir de datos observados. Su finalidad es ilustrar cómo cambia una predicción cuando se modifican las variables independientes.
 
-## Publicaciones audiovisuales
+## Publicaciones audiovisuales de LinkedIn
 
 [![Ver vídeo en LinkedIn](https://img.shields.io/badge/LinkedIn-Ver_v%C3%ADdeo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://lnkd.in/p/eYf9DVWX)
 
