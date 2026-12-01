@@ -1,9 +1,13 @@
-# Regresión Lineal Simple y Múltiple Aplicada a la Ciencia de Datos
+# Unidad 01 · Regresión Lineal Simple y Múltiple
 
-Unidad formativa de **MasterClases de Datos e IA**, organizada en diez partes consecutivas.
+[← Programa completo](../../README.md) · [Abrir portal](https://jsphlynx.github.io/MasterClases-Datos-IA/) · [Estado real](../../ESTADO_DEL_PROYECTO.md)
 
-| Parte | Contenido | Estado |
-|---|---|---|
+**Objetivo:** comprender, construir, diagnosticar e interpretar regresiones lineales, diferenciando explicaciones, predicciones y afirmaciones causales.
+
+> **Estado real:** Bloque I con borrador teórico; Bloques II–X planificados. Los simuladores son ejemplos hipotéticos, no modelos entrenados.
+
+| Parte | Bloque formativo | Estado |
+|:---:|---|---|
 | 01 | [Fundamentos conceptuales](Teoria/01_Fundamentos_Conceptuales.md) | Borrador técnico |
 | 02 | [Regresión lineal simple](Teoria/02_Regresion_Lineal_Simple.md) | Planificado |
 | 03 | [Regresión lineal múltiple](Teoria/03_Regresion_Lineal_Multiple.md) | Planificado |
@@ -13,16 +17,27 @@ Unidad formativa de **MasterClases de Datos e IA**, organizada en diez partes co
 | 07 | [Métricas, Python y R](Teoria/07_Metricas_Evaluacion.md) | Planificado |
 | 08 | [Aplicaciones profesionales](Teoria/08_Aplicaciones_Profesionales.md) | Planificado |
 | 09 | [Ventajas y limitaciones](Teoria/09_Ventajas_Limitaciones.md) | Planificado |
-| 10 | [Clasificación en Machine Learning](Teoria/10_Clasificacion_ML.md) | Planificado |
+| 10 | [Clasificación dentro de Machine Learning](Teoria/10_Clasificacion_ML.md) | Planificado |
 
-## Simuladores
-- [Regresión lineal simple](Simuladores/regresion_simple.html)
-- [Regresión lineal múltiple](Simuladores/regresion_multiple.html)
+## Experimentos en el navegador
 
-Los dos ejemplos son sintéticos y usan coeficientes definidos manualmente, no estimados con datos.
+- [Simulador de regresión simple](https://jsphlynx.github.io/MasterClases-Datos-IA/01_Estadistica_Aplicada/01_Regresion_Lineal/Simuladores/regresion_simple.html)
+- [Simulador de regresión múltiple](https://jsphlynx.github.io/MasterClases-Datos-IA/01_Estadistica_Aplicada/01_Regresion_Lineal/Simuladores/regresion_multiple.html)
 
-## Enlaces a vídeos
-Pendiente de incorporar la URL verificada de cada publicación en LinkedIn.
+Los parámetros **no han sido estimados** a partir de datos observados. Su finalidad es ilustrar cómo cambia una predicción cuando se modifican las variables independientes.
 
-## Bibliografía y reproducción
-Las referencias específicas se incorporarán tras contrastar las fuentes. Los futuros análisis en Python y R compartirán el mismo dataset y particiones cuando proceda.
+## Publicaciones audiovisuales
+
+El primer vídeo ha sido publicado en LinkedIn, pero aún no se ha incorporado aquí su URL exacta. La asociación vídeo↔parte quedará pendiente hasta disponer de una dirección verificable.
+
+## Requisitos para completar esta unidad
+
+- Validar el contenido contra fuentes consultadas efectivamente.
+- Añadir código Python y R con los mismos datos, cuando corresponda.
+- Registrar diseño de experimentos, métricas y diagnósticos.
+- Proporcionar evidencia de reproducción y límites del modelo.
+- Enlazar cada vídeo de LinkedIn con su bloque.
+
+## Fuentes de referencia
+
+Se dispone de tres libros de apoyo en el proyecto: *Ciencia de Datos desde Cero*, *Practical Statistics for Data Scientists* y *Machine Learning with Python*. No se atribuyen afirmaciones concretas a un libro sin verificar su edición y apartado. La documentación oficial y referencias verificadas se incorporarán bloque por bloque.
