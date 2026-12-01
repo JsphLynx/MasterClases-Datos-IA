@@ -28,7 +28,7 @@ La finalidad es demostrar capacidad de **comunicar conceptos complejos**, estruc
 
 | Recurso | Contenido |
 | --- | --- |
-| [Ver vídeo en LinkedIn](https://lnkd.in/p/eYf9DVWX) | Miniclase 01 de Estadística aplicada · Regresión lineal simple y múltiple aplicada a la Ciencia de Datos · Fundamentos y Conceptos |
+| [Ver vídeo en LinkedIn](https://lnkd.in/p/eYf9DVWX) | Miniclase 01 de Estadística aplicada · Regresión lineal simple y múltiple aplicada a la Ciencia de Datos · "Fundamentos conceptuales: método, algoritmo y modelo" |
 | [Portal interactivo](https://jsphlynx.github.io/MasterClases-Datos-IA/) | Presentación visual, índice y laboratorio de regresión |
 | [Regresión lineal simple y múltiple](01_Estadistica_Aplicada/01_Regresion_Lineal/README.md) | Programa de 10 bloques con estado de cada entrega |
 | [Fundamentos conceptuales](01_Estadistica_Aplicada/01_Regresion_Lineal/Teoria/01_Fundamentos_Conceptuales.md) | Borrador técnico del primer bloque |
@@ -53,7 +53,7 @@ Las áreas anteriores describen el **alcance del programa**, no contenido ya fin
 
 | Parte | Bloque | Estado |
 | :---: | --- | --- |
-| 01 | Fundamentos conceptuales: método, algoritmo y modelo | Borrador |
+| 01 | Fundamentos conceptuales: método, algoritmo y modelo | ok |
 | 02 | Regresión lineal simple | Planificado |
 | 03 | Regresión lineal múltiple | Planificado |
 | 04 | Análisis comparativo | Planificado |
