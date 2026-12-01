@@ -1,9 +1,10 @@
-# Activos visuales
+# Activos visuales de MasterClases de Datos e IA
 
-Colores de referencia extraídos de la identidad gráfica aportada: fondo azul noche, cian eléctrico, azul y magenta.
+Los recursos son adaptaciones JPEG de las **dos imágenes WebP proporcionadas por el autor**:
 
-Archivos originales suministrados por el autor para incorporar en una futura actualización:
-- Logotipo circular de cerebro y circuitos (WebP).
-- Portada horizontal «MasterClases de Datos e IA» (WebP).
+- [Portada del programa](portada-masterclases.jpg) · versión JPEG de la imagen horizontal original.
+- [Logo cerebro y circuitos](logo-cerebro-circuitos.jpg) · versión JPEG de la imagen circular original.
 
-No se incluyen aquí copias ficticias ni rutas rotas. La carga de los binarios originales está pendiente.
+La transferencia al repositorio empleó JPEG porque el flujo de transferencia de imágenes disponible realizaba una conversión; **no son binarios WebP idénticos a los originales**. Se ha respetado su contenido visual; no se atribuyen derechos de reutilización a terceros.
+
+Las imágenes aparecen en el README y en la cabecera del portal de GitHub Pages.

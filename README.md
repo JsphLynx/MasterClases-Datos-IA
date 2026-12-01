@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/logo-cerebro-circuitos.jpg" width="100" alt="Logotipo de MasterClases de Datos e IA: cerebro y circuitos neón" />
+
 # MasterClases de Datos e IA
 
 ### Datos · Conocimiento · Desarrollo · Impacto
@@ -9,6 +11,8 @@
 [**Explorar el portal web**](https://jsphlynx.github.io/MasterClases-Datos-IA/) · [**Ver la primera unidad**](01_Estadistica_Aplicada/01_Regresion_Lineal/README.md) · [**Simular regresión lineal**](https://jsphlynx.github.io/MasterClases-Datos-IA/#laboratorio) · [**Consultar estado**](ESTADO_DEL_PROYECTO.md)
 
 </div>
+
+![Portada de MasterClases de Datos e IA: programa formativo e índice de contenidos](assets/portada-masterclases.jpg)
 
 ---
 

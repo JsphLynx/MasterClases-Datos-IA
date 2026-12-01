@@ -8,6 +8,7 @@ Actualizado: 2026-12-01.
 - Borrador teórico del Bloque 01.
 - Simuladores de regresión simple y múltiple con coeficientes sintéticos establecidos manualmente.
 - Portal web estático para GitHub Pages; su disponibilidad se debe verificar en la URL publicada.
+- Portada horizontal y logotipo incorporados en formato JPEG a partir de las imágenes originales WebP aportadas.
 - Dataset determinista de 60 meses sintéticos y scripts de regresión simple/múltiple en Python y R (ejecución todavía sin verificación cruzada).
 
 ## En desarrollo y pendientes
