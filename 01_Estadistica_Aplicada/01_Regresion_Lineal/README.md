@@ -30,10 +30,18 @@ Los parámetros **no han sido estimados** a partir de datos observados. Su final
 
 El primer vídeo ha sido publicado en LinkedIn, pero aún no se ha incorporado aquí su URL exacta. La asociación vídeo↔parte quedará pendiente hasta disponer de una dirección verificable.
 
+## Material reproducible inicial
+
+- [CSV sintético y diccionario](Datasets/README.md)
+- [Python: entrenamiento, predicción, métricas y pruebas](Python/README.md)
+- [R: entrenamiento, predicción y métricas](R/README.md)
+
+Ambas implementaciones proponen utilizar 48 meses de entrenamiento y 12 de prueba. **Falta verificar su ejecución y resultados**, por lo que no se presentan métricas numéricas no contrastadas.
+
 ## Requisitos para completar esta unidad
 
 - Validar el contenido contra fuentes consultadas efectivamente.
-- Añadir código Python y R con los mismos datos, cuando corresponda.
+- Verificar y ampliar el código Python y R ya incorporado, con los mismos datos.
 - Registrar diseño de experimentos, métricas y diagnósticos.
 - Proporcionar evidencia de reproducción y límites del modelo.
 - Enlazar cada vídeo de LinkedIn con su bloque.

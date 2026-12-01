@@ -72,7 +72,15 @@ Las áreas anteriores describen el **alcance del programa**, no contenido ya fin
 
 **Utilizado en el repositorio:** Markdown · HTML5 · CSS3 · JavaScript · SVG · Git · GitHub Pages.
 
-**Previsto para las próximas unidades prácticas:** Python · pandas · NumPy · scikit-learn · R / RStudio · SQL. La mera inclusión en el plan no implica implementaciones publicadas.
+**Incluido en una demostración técnica sintética:** Python · pandas · NumPy · scikit-learn · R base (`lm`) con un único CSV y partición temporal común. **Previsto para futuras unidades:** SQL y ejercicios adicionales.
+
+## Ejemplo reproducible de modelización
+
+- [Código Python y pruebas](01_Estadistica_Aplicada/01_Regresion_Lineal/Python/README.md)
+- [Código R](01_Estadistica_Aplicada/01_Regresion_Lineal/R/README.md)
+- [Datos sintéticos y diccionario](01_Estadistica_Aplicada/01_Regresion_Lineal/Datasets/README.md)
+
+Son implementaciones demostrativas basadas en **60 observaciones sintéticas** y una división cronológica de **48 meses para entrenamiento y 12 para prueba**. Los scripts están publicados pero su ejecución cruzada aún debe verificarse.
 
 ## Calidad, límites y fuentes
 
