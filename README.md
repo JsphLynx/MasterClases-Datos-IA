@@ -35,6 +35,7 @@ La finalidad es demostrar capacidad de **comunicar conceptos complejos**, estruc
 | [Demostración múltiple](https://jsphlynx.github.io/MasterClases-Datos-IA/01_Estadistica_Aplicada/01_Regresion_Lineal/Simuladores/regresion_multiple.html) | Variación de dos variables explicativas |
 | [Estructura y metodología](ARQUITECTURA.md) | Organización, criterios de validación y reproducibilidad |
 | [Estado del proyecto](ESTADO_DEL_PROYECTO.md) | Entregado, en preparación y pendientes |
+| [Verificación técnica](VERIFICACION_TECNICA.md) | Ejecución Python, pruebas y revisión del portal |
 
 ## Áreas de conocimiento
 
@@ -84,7 +85,7 @@ Las áreas anteriores describen el **alcance del programa**, no contenido ya fin
 - [Código R](01_Estadistica_Aplicada/01_Regresion_Lineal/R/README.md)
 - [Datos sintéticos y diccionario](01_Estadistica_Aplicada/01_Regresion_Lineal/Datasets/README.md)
 
-Son implementaciones demostrativas basadas en **60 observaciones sintéticas** y una división cronológica de **48 meses para entrenamiento y 12 para prueba**. Los scripts están publicados pero su ejecución cruzada aún debe verificarse.
+Son implementaciones demostrativas basadas en **60 observaciones sintéticas** y una división cronológica de **48 meses para entrenamiento y 12 para prueba**. Python se ha ejecutado y sus dos pruebas automatizadas han pasado. La ejecución del script R y la comparación cruzada siguen pendientes. Consulta el [informe de verificación](VERIFICACION_TECNICA.md).
 
 ## Calidad, límites y fuentes
 
