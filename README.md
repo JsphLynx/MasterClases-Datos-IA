@@ -31,7 +31,7 @@ La finalidad es demostrar capacidad de **comunicar conceptos complejos**, estruc
 | [Ver vídeo en LinkedIn](https://lnkd.in/p/eYf9DVWX) | Miniclase 01 de Estadística aplicada · Regresión lineal simple y múltiple aplicada a la Ciencia de Datos · "Fundamentos conceptuales: método, algoritmo y modelo" |
 | [Portal interactivo](https://jsphlynx.github.io/MasterClases-Datos-IA/) | Presentación visual, índice y laboratorio de regresión |
 | [Regresión lineal simple y múltiple](01_Estadistica_Aplicada/01_Regresion_Lineal/README.md) | Programa de 10 bloques con estado de cada entrega |
-| [Fundamentos conceptuales](01_Estadistica_Aplicada/01_Regresion_Lineal/Teoria/01_Fundamentos_Conceptuales.md) | Borrador técnico del primer bloque |
+| [Fundamentos conceptuales](01_Estadistica_Aplicada/01_Regresion_Lineal/Teoria/01_Fundamentos_Conceptuales.md) | Teoría técnica del primer bloque |
 | [Demostración simple](https://jsphlynx.github.io/MasterClases-Datos-IA/01_Estadistica_Aplicada/01_Regresion_Lineal/Simuladores/regresion_simple.html) | Variación interactiva de una variable explicativa |
 | [Demostración múltiple](https://jsphlynx.github.io/MasterClases-Datos-IA/01_Estadistica_Aplicada/01_Regresion_Lineal/Simuladores/regresion_multiple.html) | Variación de dos variables explicativas |
 | [Estructura y metodología](ARQUITECTURA.md) | Organización, criterios de validación y reproducibilidad |
