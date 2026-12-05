@@ -37,7 +37,7 @@ La evidencia necesaria depende de la pregunta que se quiera responder. [1–3, 5
 
 **La pregunta de negocio cambia la cantidad que interesa.** Para estimar el tiempo total esperado de una tanda de pedidos puede ser útil sumar sus tiempos medios estimados. Para prometer que nueve de cada diez pedidos terminarán antes de una hora concreta interesa el percentil 90 del tiempo, además de comprobar su cobertura en pedidos nuevos. Una previsión media de 14 minutos, por sí sola, deja abierta la probabilidad de superar los 14. [2; aplicación didáctica]
 
-## 2. ¿Es un algoritmo o un Modelo?
+## 2. ¿Es un Algoritmo o un Modelo?
 
 **Regresión Lineal** puede designar el método de análisis o la familia de modelos. Cuando una biblioteca de software ofrece un estimador con ese nombre, también proporciona mecanismos para ajustarlo y para predecir. Para documentar un proyecto con precisión conviene identificar las piezas que ese nombre reúne. [1–5]
 
