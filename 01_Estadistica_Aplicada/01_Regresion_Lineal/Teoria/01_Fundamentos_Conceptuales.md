@@ -81,6 +81,7 @@ La regresión lineal representa la media condicional mediante una combinación l
 Distinguir especificación, estimación y predicción evita confundir el modelo con su procedimiento de ajuste.
 
 Método - Modelo - Algoritmo
+
 El método estadístico establece cómo estimar e interpretar relaciones. El modelo matemático especifica la relación. Mínimos cuadrados ordinarios es un criterio de estimación que minimiza la suma de residuos al cuadrado; puede resolverse mediante distintos algoritmos numéricos. El modelo ajustado contiene los coeficientes estimados y permite generar predicciones. Una asociación no demuestra causalidad.
 
 
