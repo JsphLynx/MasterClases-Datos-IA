@@ -1,14 +1,14 @@
-# Bloque I · Fundamentos conceptuales de la regresión lineal
+# Bloque I · Fundamentos Conceptuales de la Regresión Lineal
 
-**MasterClases de Datos e IA · Parte 01 · Borrador técnico**
+**MasterClases de Datos e IA · Parte 01**
 
-Dos pedidos tardan 12 y 16 minutos en prepararse. El sistema había estimado 14 minutos para cada uno. ¿Qué representan esos 14 minutos? ¿En qué momento intervino el algoritmo? Son dos preguntas distintas. La primera se refiere al significado de la predicción. La segunda, a cómo se obtuvo la regla que la produce.
+Supongamos un entorno empresarial dónde dos pedidos tardan 12 y 16 minutos en prepararse. El sistema había estimado 14 minutos para cada uno. ¿Qué representan esos 14 minutos? ¿En qué momento intervino el algoritmo? Son dos preguntas distintas. La primera se refiere al significado de la predicción. La segunda, a cómo se obtuvo la regla que la produce.
 
-## 1. ¿Qué es la regresión lineal?
+## 1. ¿Qué es la Regresión Lineal?
 
 La regresión lineal es un método estadístico que representa una **respuesta cuantitativa** en función de características observables mediante un modelo **lineal en sus coeficientes**. En su interpretación habitual se busca aproximar la **media de la respuesta para unas características dadas**. En aprendizaje automático, ajustar esa regla con ejemplos en los que ya conocemos tanto las características como la respuesta es una tarea de **aprendizaje supervisado**. [1–4]
 
-### Cómo se traduce esa definición a un conjunto de datos
+### ¿Cómo se traduce esa Definición a un Conjunto de Datos?
 
 | Concepto | Significado en el ejemplo del almacén |
 | --- | --- |
@@ -22,7 +22,7 @@ La notación $E[Y\mid X=x]$ se lee «tiempo medio dadas estas características»
 
 *Lineal* describe la estructura matemática escogida: los coeficientes desconocidos ponderan términos que se combinan mediante una suma. Es una propiedad de la **regla propuesta**. La adecuación de esa regla al proceso que generó los datos es una cuestión empírica. El hecho de que un programa devuelva coeficientes solo acredita que ha completado un cálculo. [3, 4]
 
-### Qué se pretende averiguar
+### ¿Qué se Pretende Averiguar?
 
 La evidencia necesaria depende de la pregunta que se quiera responder. [1–3, 5]
 
@@ -37,9 +37,9 @@ La evidencia necesaria depende de la pregunta que se quiera responder. [1–3, 5
 
 **La pregunta de negocio cambia la cantidad que interesa.** Para estimar el tiempo total esperado de una tanda de pedidos puede ser útil sumar sus tiempos medios estimados. Para prometer que nueve de cada diez pedidos terminarán antes de una hora concreta interesa el percentil 90 del tiempo, además de comprobar su cobertura en pedidos nuevos. Una previsión media de 14 minutos, por sí sola, deja abierta la probabilidad de superar los 14. [2; aplicación didáctica]
 
-## 2. ¿Es un algoritmo o un modelo?
+## 2. ¿Es un algoritmo o un Modelo?
 
-**Regresión lineal** puede designar el método de análisis o la familia de modelos. Cuando una biblioteca de software ofrece un estimador con ese nombre, también proporciona mecanismos para ajustarlo y para predecir. Para documentar un proyecto con precisión conviene identificar las piezas que ese nombre reúne. [1–5]
+**Regresión Lineal** puede designar el método de análisis o la familia de modelos. Cuando una biblioteca de software ofrece un estimador con ese nombre, también proporciona mecanismos para ajustarlo y para predecir. Para documentar un proyecto con precisión conviene identificar las piezas que ese nombre reúne. [1–5]
 
 | Término | Pregunta que responde | Significado |
 | --- | --- | --- |
@@ -51,7 +51,7 @@ La evidencia necesaria depende de la pregunta que se quiera responder. [1–3, 5
 | Algoritmo de estimación | ¿Cómo encontramos esos coeficientes? | Mediante operaciones numéricas. Por ejemplo, se puede usar una factorización QR o un procedimiento iterativo como el descenso del gradiente. [1, 6] |
 | Modelo ajustado o entrenado | ¿Qué queda al terminar? | Una regla con coeficientes estimados. Aplicarla a las entradas de otro pedido produce una predicción individual. |
 
-### Un cálculo que separa dato, predicción y criterio
+### Un Cálculo que separa Dato, Predicción y Criterio
 
 En el ejemplo sintético del almacén, los pedidos C y D tienen un tiempo ajustado de 14 minutos. Adoptamos la convención **residuo = observado − ajustado**. [2; datos sintéticos del Bloque I]
 
@@ -62,13 +62,13 @@ En el ejemplo sintético del almacén, los pedidos C y D tienen un tiempo ajusta
 
 La suma de los dos residuos es cero aunque ambas estimaciones se desvían dos minutos. Al elevarlos al cuadrado, estos pedidos aportan **8 min²** al criterio de ajuste del conjunto. Se puede verificar ese cálculo sin conocer qué algoritmo encontró los coeficientes. Además, los dos pedidos ya participaron en el ajuste: demostrar cómo se calcula un residuo y medir el error en pedidos futuros requieren datos distintos. [1–3]
 
-### Dos distinciones que conviene conservar al programar
+### Dos Distinciones que conviene Conservar al Programar
 
-**Criterio y algoritmo.** MCO define la cantidad que se minimiza. Grus ilustra que una fórmula directa y un procedimiento iterativo pueden estimar los parámetros del mismo modelo. En el procedimiento iterativo importan el tamaño de los pasos y el momento en que se detiene el cálculo. Por eso, al documentar «se usó descenso del gradiente», también conviene indicar qué función se minimizó. [1, 4]
+**Criterio y Algoritmo.** MCO define la cantidad que se minimiza. Grus ilustra que una fórmula directa y un procedimiento iterativo pueden estimar los parámetros del mismo modelo. En el procedimiento iterativo importan el tamaño de los pasos y el momento en que se detiene el cálculo. Por eso, al documentar «se usó descenso del gradiente», también conviene indicar qué función se minimizó. [1, 4]
 
-**Ajustar y predecir.** En la interfaz habitual de scikit-learn, crear un estimador configura su comportamiento. La llamada a `fit` aprende a partir de las entradas históricas y sus respuestas. La llamada a `predict` aplica la regla aprendida a las entradas recibidas. Una predicción es un número devuelto por el modelo. Para evaluar su error hace falta obtener posteriormente el valor observado. [3]
+**Ajustar y Predecir.** En la interfaz habitual de scikit-learn, crear un estimador configura su comportamiento. La llamada a `fit` aprende a partir de las entradas históricas y sus respuestas. La llamada a `predict` aplica la regla aprendida a las entradas recibidas. Una predicción es un número devuelto por el modelo. Para evaluar su error hace falta obtener posteriormente el valor observado. [3]
 
-### Qué aporta el contraste entre libros
+### ¿Qué aporta el Contraste entre Libros?
 
 Gorunescu presenta la regresión desde la minería de datos y distingue dos usos: cuantificar relaciones y predecir valores. Deisenroth, Faisal y Ong dan un paso previo al cálculo: especifican una familia de funciones y distinguen la respuesta observada, sujeta a ruido, de la función que interesa aprender. Juntas, estas dos lecturas explican por qué el sistema puede estimar 14 minutos aunque dos pedidos observados duren 12 y 16. [4, 5]
 
@@ -78,7 +78,7 @@ La palabra *modelo* también cambia de uso al programar. Müller y Guido muestra
 
 Distinguir especificación, estimación y predicción evita confundir el modelo con su procedimiento de ajuste.
 
-## Bibliografía y pasajes consultados
+## Bibliografía y Pasajes Consultados
 
 Los localizadores distinguen el número de página del PDF de la paginación impresa. Los dos pedidos del ejemplo son datos didácticos sintéticos de la serie.
 
