@@ -51,7 +51,7 @@ La evidencia necesaria depende de la pregunta que se quiera responder. [1–3, 5
 | Algoritmo de estimación | ¿Cómo encontramos esos coeficientes? | Mediante operaciones numéricas. Por ejemplo, se puede usar una factorización QR o un procedimiento iterativo como el descenso del gradiente. [1, 6] |
 | Modelo ajustado o entrenado | ¿Qué queda al terminar? | Una regla con coeficientes estimados. Aplicarla a las entradas de otro pedido produce una predicción individual. |
 
-### Un Cálculo que separa Dato, Predicción y Criterio
+### Un Cálculo que separa 'dato', 'predicción' y 'criterio'
 
 En el ejemplo sintético del almacén, los pedidos C y D tienen un tiempo ajustado de 14 minutos. Adoptamos la convención **residuo = observado − ajustado**. [2; datos sintéticos del Bloque I]
 
